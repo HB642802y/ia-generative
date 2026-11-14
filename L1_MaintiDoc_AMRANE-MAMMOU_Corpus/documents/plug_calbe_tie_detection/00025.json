@@ -1,0 +1,262 @@
+{
+    "version": "5.0.0",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    1001.31,
+                    479.02
+                ],
+                [
+                    1040.9099999999999,
+                    515.09
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    859.78,
+                    296.93
+                ],
+                [
+                    924.88,
+                    333.26
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    1017.15,
+                    574.93
+                ],
+                [
+                    1043.55,
+                    601.3199999999999
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    830.51,
+                    315.6
+                ],
+                [
+                    885.01,
+                    375.15000000000003
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    842.12,
+                    372.12
+                ],
+                [
+                    902.17,
+                    424.61
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    853.22,
+                    423.09
+                ],
+                [
+                    905.2,
+                    479.60999999999996
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    902.17,
+                    415.02
+                ],
+                [
+                    932.4499999999999,
+                    468.51
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1002.6,
+                    369.09
+                ],
+                [
+                    1056.09,
+                    409.96999999999997
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1004.62,
+                    414.01
+                ],
+                [
+                    1056.6,
+                    459.43
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    987.55,
+                    262.22
+                ],
+                [
+                    1034.8999999999999,
+                    298.0
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1000.87,
+                    325.7
+                ],
+                [
+                    1047.83,
+                    363.71999999999997
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1290.13,
+                    195.84
+                ],
+                [
+                    1338.88,
+                    224.73000000000002
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1324.44,
+                    159.01
+                ],
+                [
+                    1388.3500000000001,
+                    190.79
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1298.08,
+                    264.45
+                ],
+                [
+                    1348.99,
+                    293.34
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        }
+    ],
+    "imagePath": "00025.png",
+    "imageData": null,
+    "imageHeight": 1080,
+    "imageWidth": 1920
+}

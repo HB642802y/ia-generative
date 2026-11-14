@@ -1,0 +1,28 @@
+{
+    "version": "5.0.0",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1232.22,
+                    456.22
+                ],
+                [
+                    1401.1100000000001,
+                    847.33
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        }
+    ],
+    "imagePath": "00230.png",
+    "imageData": null,
+    "imageHeight": 1080,
+    "imageWidth": 1920
+}

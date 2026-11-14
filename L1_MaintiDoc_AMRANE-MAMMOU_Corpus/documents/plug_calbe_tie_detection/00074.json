@@ -1,0 +1,190 @@
+{
+    "version": "5.0.0",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    1078.61,
+                    58.04
+                ],
+                [
+                    1106.34,
+                    105.03999999999999
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    1362.14,
+                    77.3
+                ],
+                [
+                    1406.0500000000002,
+                    116.6
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1096.33,
+                    188.25
+                ],
+                [
+                    1168.83,
+                    255.28
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1190.32,
+                    199.81
+                ],
+                [
+                    1295.1799999999998,
+                    278.4
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    961.79,
+                    794.92
+                ],
+                [
+                    1026.4099999999999,
+                    835.9499999999999
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    1405.9,
+                    710.82
+                ],
+                [
+                    1428.46,
+                    762.1
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1036.67,
+                    739.54
+                ],
+                [
+                    1088.97,
+                    790.8199999999999
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1113.59,
+                    716.97
+                ],
+                [
+                    1203.85,
+                    764.15
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    1242.82,
+                    743.64
+                ],
+                [
+                    1279.74,
+                    770.31
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "cable_tie",
+            "points": [
+                [
+                    990.51,
+                    707.74
+                ],
+                [
+                    1018.2,
+                    762.1
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        }
+    ],
+    "imagePath": "00074.png",
+    "imageData": null,
+    "imageHeight": 1080,
+    "imageWidth": 1920
+}

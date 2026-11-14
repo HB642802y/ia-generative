@@ -1,0 +1,118 @@
+{
+    "version": "5.0.0",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "plug",
+            "points": [
+                [
+                    974.44,
+                    175.56
+                ],
+                [
+                    1061.1100000000001,
+                    268.89
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    956.67,
+                    251.11
+                ],
+                [
+                    1047.78,
+                    324.44
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    943.33,
+                    313.33
+                ],
+                [
+                    1018.8900000000001,
+                    380.0
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    863.33,
+                    613.33
+                ],
+                [
+                    945.5600000000001,
+                    726.6700000000001
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    854.44,
+                    711.11
+                ],
+                [
+                    934.44,
+                    811.11
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    823.33,
+                    820.0
+                ],
+                [
+                    890.0,
+                    882.22
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        }
+    ],
+    "imagePath": "00070.png",
+    "imageData": null,
+    "imageHeight": 1080,
+    "imageWidth": 1920
+}

@@ -1,0 +1,46 @@
+{
+    "version": "5.0.0",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "plug",
+            "points": [
+                [
+                    485.62,
+                    517.62
+                ],
+                [
+                    539.06,
+                    582.8
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        },
+        {
+            "label": "plug",
+            "points": [
+                [
+                    682.33,
+                    628.6
+                ],
+                [
+                    746.9100000000001,
+                    669.7
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {},
+            "mask": null
+        }
+    ],
+    "imagePath": "00062.png",
+    "imageData": null,
+    "imageHeight": 1080,
+    "imageWidth": 1920
+}

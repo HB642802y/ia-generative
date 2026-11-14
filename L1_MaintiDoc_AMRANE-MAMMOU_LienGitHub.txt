@@ -1,1 +1,2 @@
-COLLER_ICI_L_URL_DU_DEPOT_GITHUB
+https://github.com/HB642802y/ia-generative.git
+`
