@@ -5,3 +5,7 @@ venv/
 *.pyc
 corpus/images/**/*.png
 corpus/images/**/*.jpg
+
+.env
+
+.venv/

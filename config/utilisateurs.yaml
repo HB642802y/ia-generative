@@ -1,0 +1,14 @@
+
+users:
+  technicien_pcb:
+    groups:
+      - maintenance_pcb
+
+  technicien_cablage:
+    groups:
+      - maintenance_cablage
+
+  responsable:
+    groups:
+      - maintenance_pcb
+      - maintenance_cablage
