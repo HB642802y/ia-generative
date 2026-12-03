@@ -1,0 +1,4 @@
+﻿outil,document,page,type_scan,dpi,repetitions,temps_moyen_s,temps_median_s,CER,WER,RAM_pic_Mo,VRAM_pic_Mo,device,licence
+tesseract,boite-cart.pdf,3,scan_simule,300,1,7.173966199999995,7.173966199999995,0.010416666666666666,0.08062234794908062,243.5625,0,CPU,Apache-2.0
+tesseract,boite-cart.pdf,5,scan_simule,300,1,4.465085199999976,4.465085199999976,0.052534562211981564,0.12721893491124261,239.8359375,0,CPU,Apache-2.0
+tesseract,boite-cart.pdf,11,scan_simule,300,1,2.6039052999999512,2.6039052999999512,0.05011655011655012,0.11229946524064172,244.89453125,0,CPU,Apache-2.0

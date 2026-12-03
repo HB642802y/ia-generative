@@ -1,5 +1,6 @@
 
 users:
+
   technicien_pcb:
     groups:
       - maintenance_pcb

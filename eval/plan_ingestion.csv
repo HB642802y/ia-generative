@@ -1,0 +1,15 @@
+﻿document_id,filename,format,version,action,raison,elements_existants,vecteurs_existants,droits_utilisation
+DOC-d1419d8b11c3a541,boite-cart.pdf,pdf_natif,1.0,A_VERIFIER,Contenu et compteurs coherents; integrite complete non verifiee,49,39,a_verifier
+DOC-256ae306de394a6b,electronics-15-05047-v2.pdf,pdf_natif,non_verifiee,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-19181c43bdd7b39f,PCBA_Measurement.pdf,pdf_natif,non_verifiee,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-064e094b76c13f71,BEST_PCB_Repair_Manual.pdf,pdf_natif,non_verifiee,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-9483678ffbee9345,Molex_Quality_Crimping.pdf,pdf_natif,Rev D,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-a498a0ede7edc90d,NASA-STD-8739.12A.pdf,pdf_natif,A,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-05c7a4fa06c2f29a,NASA-STD-8739.3.pdf,pdf_natif,non_verifiee,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-2e5f89fd2fd85cea,Cablage_inspection_scan.pdf,pdf_scanne,scan_simule_v1,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-85611d2030b538ed,PCB_maintenance_scan.pdf,pdf_scanne,scan_simule_v1,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-99856d17935af4cb,Tektronix_543.pdf,pdf_mixte,non_verifiee,EXCLURE,Aucune permission,0,0,a_verifier
+DOC-481902fa94ca17c2,Tektronix_T4005.pdf,pdf_mixte,non_verifiee,EXCLURE,Aucune permission,0,0,a_verifier
+DOC-936ce006767011ad,NASA_8739.4A_change2.pdf,pdf_natif,A-change2,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-85faa83621b60ea0,NASA_8739.4A_change3.pdf,pdf_natif,A-change3,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier
+DOC-2192534778954694,NASA_8739.4A_change4.pdf,pdf_natif,A-change4,NOUVEAU,Document absent de PostgreSQL,0,0,a_verifier

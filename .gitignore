@@ -3,9 +3,15 @@ __pycache__/
 .venv/
 venv/
 *.pyc
+.pytest_cache/
+.codex/
 corpus/images/**/*.png
 corpus/images/**/*.jpg
 
 .env
 
 .venv/
+
+backups/
+
+inventaire_backup.csv
